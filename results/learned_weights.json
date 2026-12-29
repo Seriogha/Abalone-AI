@@ -1,0 +1,53 @@
+{
+ "data": "data/selfplay_d2.jsonl",
+ "positions": 19286,
+ "games": 228,
+ "train_positions": 15636,
+ "val_positions": 3650,
+ "win_rate_side_to_move_train": 0.5002,
+ "models": {
+  "constant": {
+   "log_loss": 0.6932,
+   "accuracy": 0.4384
+  },
+  "material_only": {
+   "log_loss": 0.531,
+   "accuracy": 0.64
+  },
+  "hand_weights": {
+   "log_loss": 0.5209,
+   "accuracy": 0.64
+  },
+  "learned": {
+   "log_loss": 0.4568,
+   "accuracy": 0.7425
+  }
+ },
+ "learned_eval_weights": {
+  "material": 1000.0,
+  "progress": 588.84,
+  "centre": 354.48,
+  "cohesion": 192.17,
+  "wedge": -437.41,
+  "rim": -375.81,
+  "threat": 2823.01
+ },
+ "standardized_betas": {
+  "material": 0.3289,
+  "progress": 0.9444,
+  "centre": 0.705,
+  "cohesion": 0.4041,
+  "wedge": -0.1146,
+  "rim": -0.1791,
+  "threat": 0.5171
+ },
+ "hand_eval_weights": {
+  "material": 1000,
+  "progress": 100,
+  "centre": 3,
+  "cohesion": 2,
+  "wedge": 6,
+  "rim": 0,
+  "threat": 15
+ }
+}

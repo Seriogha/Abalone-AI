@@ -1,0 +1,129 @@
+{
+ "note": "Step 3, attempt 1: evaluation + progress term (weight 100). Same seeds and fixed depth 3 as results/baseline_v1_strength.json (before: 7W 2D 1L, 1 win by six).",
+ "apex": "apex:d3",
+ "opponent": "and_or",
+ "games": 10,
+ "W": 8,
+ "D": 1,
+ "L": 1,
+ "score_rate": 0.85,
+ "wilson95": [
+  0.541,
+  0.965
+ ],
+ "wins_by_six": 1,
+ "total_captured": 32,
+ "total_lost": 9,
+ "games_detail": [
+  {
+   "game": 0,
+   "apex_color": "black",
+   "outcome": "W",
+   "end": "ply_limit",
+   "plies": 200,
+   "captured": 3,
+   "lost": 0,
+   "seconds": 49.4,
+   "opponent": "and_or"
+  },
+  {
+   "game": 1,
+   "apex_color": "white",
+   "outcome": "W",
+   "end": "ply_limit",
+   "plies": 200,
+   "captured": 2,
+   "lost": 0,
+   "seconds": 48.0,
+   "opponent": "and_or"
+  },
+  {
+   "game": 2,
+   "apex_color": "black",
+   "outcome": "D",
+   "end": "repetition",
+   "plies": 175,
+   "captured": 0,
+   "lost": 0,
+   "seconds": 47.1,
+   "opponent": "and_or"
+  },
+  {
+   "game": 3,
+   "apex_color": "white",
+   "outcome": "W",
+   "end": "ply_limit",
+   "plies": 200,
+   "captured": 3,
+   "lost": 0,
+   "seconds": 41.1,
+   "opponent": "and_or"
+  },
+  {
+   "game": 4,
+   "apex_color": "black",
+   "outcome": "W",
+   "end": "ply_limit",
+   "plies": 200,
+   "captured": 4,
+   "lost": 2,
+   "seconds": 40.4,
+   "opponent": "and_or"
+  },
+  {
+   "game": 5,
+   "apex_color": "white",
+   "outcome": "W",
+   "end": "ply_limit",
+   "plies": 200,
+   "captured": 4,
+   "lost": 2,
+   "seconds": 39.8,
+   "opponent": "and_or"
+  },
+  {
+   "game": 6,
+   "apex_color": "black",
+   "outcome": "W",
+   "end": "six",
+   "plies": 175,
+   "captured": 6,
+   "lost": 1,
+   "seconds": 36.0,
+   "opponent": "and_or"
+  },
+  {
+   "game": 7,
+   "apex_color": "white",
+   "outcome": "W",
+   "end": "ply_limit",
+   "plies": 200,
+   "captured": 4,
+   "lost": 2,
+   "seconds": 36.3,
+   "opponent": "and_or"
+  },
+  {
+   "game": 8,
+   "apex_color": "black",
+   "outcome": "W",
+   "end": "ply_limit",
+   "plies": 200,
+   "captured": 5,
+   "lost": 0,
+   "seconds": 44.1,
+   "opponent": "and_or"
+  },
+  {
+   "game": 9,
+   "apex_color": "white",
+   "outcome": "L",
+   "end": "ply_limit",
+   "plies": 200,
+   "captured": 1,
+   "lost": 2,
+   "seconds": 56.6,
+   "opponent": "and_or"
+  }
+ ]
+}

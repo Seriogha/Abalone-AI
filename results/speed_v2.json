@@ -1,0 +1,24 @@
+{
+ "note": "Speed after Step 4 (bitboard evaluation, PVS, LMR). Same command and machine as results/baseline_v1_speed.json.",
+ "speed": {
+  "seconds_per_move": 1.0,
+  "positions": 20,
+  "mean_depth": 3.45,
+  "depth_counts": {
+   "3": 11,
+   "4": 9
+  },
+  "mean_positions_per_s": 26961
+ },
+ "evaluation_per_second": {
+  "reference": 31551,
+  "bitboard": 124496
+ },
+ "depth4_mean_nodes_6_positions": {
+  "alphabeta": 227680,
+  "+ordering": 44048,
+  "+tt": 25565,
+  "+pvs": 24398,
+  "+lmr": 16643
+ }
+}

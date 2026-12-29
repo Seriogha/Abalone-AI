@@ -1,0 +1,135 @@
+{
+ "summary": {
+  "mode": "depth 4",
+  "solved": 15,
+  "positions": 15,
+  "by_category": {
+   "gain": "9/9",
+   "limit": "3/3",
+   "save": "2/2",
+   "win": "1/1"
+  }
+ },
+ "rows": [
+  {
+   "position": 0,
+   "category": "win",
+   "solved": true,
+   "move": "C5-B5 SE push1 OUT",
+   "depth": 1,
+   "seconds": 0.0
+  },
+  {
+   "position": 1,
+   "category": "gain",
+   "solved": true,
+   "move": "C3-C4 W push1",
+   "depth": 4,
+   "seconds": 1.19
+  },
+  {
+   "position": 2,
+   "category": "save",
+   "solved": true,
+   "move": "F5-E4 NE push1",
+   "depth": 4,
+   "seconds": 1.2
+  },
+  {
+   "position": 3,
+   "category": "limit",
+   "solved": true,
+   "move": "F7-E7 SE",
+   "depth": 4,
+   "seconds": 2.72
+  },
+  {
+   "position": 4,
+   "category": "gain",
+   "solved": true,
+   "move": "E7-C5 NE push2 OUT",
+   "depth": 4,
+   "seconds": 1.14
+  },
+  {
+   "position": 5,
+   "category": "gain",
+   "solved": true,
+   "move": "A4 NE",
+   "depth": 4,
+   "seconds": 0.35
+  },
+  {
+   "position": 6,
+   "category": "gain",
+   "solved": true,
+   "move": "G5-G7 W push2 OUT",
+   "depth": 4,
+   "seconds": 1.13
+  },
+  {
+   "position": 7,
+   "category": "gain",
+   "solved": true,
+   "move": "G8-F7 NE push1 OUT",
+   "depth": 4,
+   "seconds": 0.86
+  },
+  {
+   "position": 8,
+   "category": "limit",
+   "solved": true,
+   "move": "G5-E3 NE push1",
+   "depth": 4,
+   "seconds": 0.85
+  },
+  {
+   "position": 9,
+   "category": "save",
+   "solved": true,
+   "move": "E6-C4 SW",
+   "depth": 4,
+   "seconds": 0.83
+  },
+  {
+   "position": 10,
+   "category": "gain",
+   "solved": true,
+   "move": "F6-D6 SE push2 OUT",
+   "depth": 4,
+   "seconds": 1.22
+  },
+  {
+   "position": 11,
+   "category": "gain",
+   "solved": true,
+   "move": "F4-D4 NW push2 OUT",
+   "depth": 4,
+   "seconds": 1.04
+  },
+  {
+   "position": 12,
+   "category": "gain",
+   "solved": true,
+   "move": "D5-B3 SW push1 OUT",
+   "depth": 4,
+   "seconds": 3.62
+  },
+  {
+   "position": 13,
+   "category": "gain",
+   "solved": true,
+   "move": "C3-B2 SW push1 OUT",
+   "depth": 4,
+   "seconds": 0.85
+  },
+  {
+   "position": 14,
+   "category": "limit",
+   "solved": true,
+   "move": "E3-E4 W push1",
+   "depth": 4,
+   "seconds": 3.14
+  }
+ ]
+}

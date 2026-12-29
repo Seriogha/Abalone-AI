@@ -1,0 +1,128 @@
+{
+ "positions": 6,
+ "seed": 1,
+ "mean_branching": 72.5,
+ "value_mismatches": 0,
+ "rows": [
+  {
+   "depth": 1,
+   "config": "minimax",
+   "mean_nodes": 72,
+   "mean_seconds": 0.003,
+   "theory_minimax_b^d": 72,
+   "theory_best_ab_b^(d/2)": 9
+  },
+  {
+   "depth": 1,
+   "config": "alphabeta",
+   "mean_nodes": 72,
+   "mean_seconds": 0.003,
+   "theory_minimax_b^d": 72,
+   "theory_best_ab_b^(d/2)": 9
+  },
+  {
+   "depth": 1,
+   "config": "+ordering",
+   "mean_nodes": 72,
+   "mean_seconds": 0.003,
+   "theory_minimax_b^d": 72,
+   "theory_best_ab_b^(d/2)": 9
+  },
+  {
+   "depth": 1,
+   "config": "+tt",
+   "mean_nodes": 72,
+   "mean_seconds": 0.003,
+   "theory_minimax_b^d": 72,
+   "theory_best_ab_b^(d/2)": 9
+  },
+  {
+   "depth": 2,
+   "config": "minimax",
+   "mean_nodes": 5854,
+   "mean_seconds": 0.155,
+   "theory_minimax_b^d": 5256,
+   "theory_best_ab_b^(d/2)": 72
+  },
+  {
+   "depth": 2,
+   "config": "alphabeta",
+   "mean_nodes": 496,
+   "mean_seconds": 0.016,
+   "theory_minimax_b^d": 5256,
+   "theory_best_ab_b^(d/2)": 72
+  },
+  {
+   "depth": 2,
+   "config": "+ordering",
+   "mean_nodes": 370,
+   "mean_seconds": 0.016,
+   "theory_minimax_b^d": 5256,
+   "theory_best_ab_b^(d/2)": 72
+  },
+  {
+   "depth": 2,
+   "config": "+tt",
+   "mean_nodes": 370,
+   "mean_seconds": 0.015,
+   "theory_minimax_b^d": 5256,
+   "theory_best_ab_b^(d/2)": 72
+  },
+  {
+   "depth": 3,
+   "config": "minimax",
+   "mean_nodes": 430332,
+   "mean_seconds": 11.537,
+   "theory_minimax_b^d": 381078,
+   "theory_best_ab_b^(d/2)": 617
+  },
+  {
+   "depth": 3,
+   "config": "alphabeta",
+   "mean_nodes": 25020,
+   "mean_seconds": 0.702,
+   "theory_minimax_b^d": 381078,
+   "theory_best_ab_b^(d/2)": 617
+  },
+  {
+   "depth": 3,
+   "config": "+ordering",
+   "mean_nodes": 9698,
+   "mean_seconds": 0.297,
+   "theory_minimax_b^d": 381078,
+   "theory_best_ab_b^(d/2)": 617
+  },
+  {
+   "depth": 3,
+   "config": "+tt",
+   "mean_nodes": 6683,
+   "mean_seconds": 0.246,
+   "theory_minimax_b^d": 381078,
+   "theory_best_ab_b^(d/2)": 617
+  },
+  {
+   "depth": 4,
+   "config": "alphabeta",
+   "mean_nodes": 227680,
+   "mean_seconds": 6.966,
+   "theory_minimax_b^d": 27628164,
+   "theory_best_ab_b^(d/2)": 5256
+  },
+  {
+   "depth": 4,
+   "config": "+ordering",
+   "mean_nodes": 44048,
+   "mean_seconds": 1.945,
+   "theory_minimax_b^d": 27628164,
+   "theory_best_ab_b^(d/2)": 5256
+  },
+  {
+   "depth": 4,
+   "config": "+tt",
+   "mean_nodes": 25565,
+   "mean_seconds": 1.102,
+   "theory_minimax_b^d": 27628164,
+   "theory_best_ab_b^(d/2)": 5256
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+{
+ "note": "Step 0 baseline, measured before the Step 1 changes. Command: python -m experiments.baseline --positions 20 --seconds 1.0 --seed 1 (speed part). Machine: development sandbox, 1 CPU core; time-based, so compare only runs on the same machine.",
+ "speed": {"seconds_per_move": 1.0, "positions": 20, "mean_depth": 3.3, "depth_counts": {"3": 14, "4": 6}, "mean_positions_per_s": 38808}
+}

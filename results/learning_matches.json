@@ -1,0 +1,167 @@
+{
+ "note": "Step 5: learned weights in play. Apex depth 3 vs and_or, same seeds as results/step3_progress_d3_vs_andor.json (hand weights: 8W 1D 1L, 32 captured / 9 lost).",
+ "hand_weights": {
+  "W": 8,
+  "D": 1,
+  "L": 1,
+  "source": "results/step3_progress_d3_vs_andor.json"
+ },
+ "B_hybrid": {
+  "games": 10,
+  "W": 4,
+  "D": 1,
+  "L": 5,
+  "wins_by_six": 2,
+  "captured": 22,
+  "lost": 19,
+  "games_detail": [
+   {
+    "game": 0,
+    "variant": "B_hybrid",
+    "outcome": "L",
+    "end": "ply_limit",
+    "plies": 200,
+    "captured": 1,
+    "lost": 2
+   },
+   {
+    "game": 1,
+    "variant": "B_hybrid",
+    "outcome": "W",
+    "end": "six",
+    "plies": 148,
+    "captured": 6,
+    "lost": 3
+   },
+   {
+    "game": 2,
+    "variant": "B_hybrid",
+    "outcome": "W",
+    "end": "ply_limit",
+    "plies": 200,
+    "captured": 2,
+    "lost": 1
+   },
+   {
+    "game": 3,
+    "variant": "B_hybrid",
+    "outcome": "L",
+    "end": "ply_limit",
+    "plies": 200,
+    "captured": 1,
+    "lost": 2
+   },
+   {
+    "game": 4,
+    "variant": "B_hybrid",
+    "outcome": "W",
+    "end": "ply_limit",
+    "plies": 200,
+    "captured": 4,
+    "lost": 2
+   },
+   {
+    "game": 5,
+    "variant": "B_hybrid",
+    "outcome": "L",
+    "end": "ply_limit",
+    "plies": 200,
+    "captured": 0,
+    "lost": 2
+   },
+   {
+    "game": 6,
+    "variant": "B_hybrid",
+    "outcome": "L",
+    "end": "ply_limit",
+    "plies": 200,
+    "captured": 1,
+    "lost": 2
+   },
+   {
+    "game": 7,
+    "variant": "B_hybrid",
+    "outcome": "D",
+    "end": "repetition",
+    "plies": 77,
+    "captured": 1,
+    "lost": 0
+   },
+   {
+    "game": 8,
+    "variant": "B_hybrid",
+    "outcome": "L",
+    "end": "ply_limit",
+    "plies": 200,
+    "captured": 0,
+    "lost": 2
+   },
+   {
+    "game": 9,
+    "variant": "B_hybrid",
+    "outcome": "W",
+    "end": "six",
+    "plies": 108,
+    "captured": 6,
+    "lost": 3
+   }
+  ]
+ },
+ "A_learned": {
+  "games": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "wins_by_six": 0,
+  "captured": 8,
+  "lost": 13,
+  "games_detail": [
+   {
+    "game": 0,
+    "variant": "A_learned",
+    "outcome": "L",
+    "end": "ply_limit",
+    "plies": 200,
+    "captured": 0,
+    "lost": 3
+   },
+   {
+    "game": 1,
+    "variant": "A_learned",
+    "outcome": "L",
+    "end": "ply_limit",
+    "plies": 200,
+    "captured": 1,
+    "lost": 3
+   },
+   {
+    "game": 2,
+    "variant": "A_learned",
+    "outcome": "L",
+    "end": "ply_limit",
+    "plies": 200,
+    "captured": 0,
+    "lost": 2
+   },
+   {
+    "game": 3,
+    "variant": "A_learned",
+    "outcome": "W",
+    "end": "ply_limit",
+    "plies": 200,
+    "captured": 4,
+    "lost": 2
+   },
+   {
+    "game": 4,
+    "variant": "A_learned",
+    "outcome": "D",
+    "end": "ply_limit",
+    "plies": 200,
+    "captured": 3,
+    "lost": 3
+   }
+  ]
+ },
+ "conclusion": "The learned model predicts the winner better (validation accuracy 0.74 vs 0.64, log loss 0.457 vs 0.521) but plays worse inside the search; hand weights are kept (D19)."
+}

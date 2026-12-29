@@ -1,0 +1,101 @@
+{
+ "summary": {
+  "depth": 8,
+  "positions_requested": 12,
+  "positions_completed": 11,
+  "seed": 2,
+  "mismatches": 0,
+  "note": "Position 11 was interrupted (sandbox stopped background processes); 11 of 12 completed. Before the TT fix (D14) positions 3, 5 and 7 mismatched.",
+  "command": "python -m experiments.verify_search --depth 8 --positions 12 --seed 2"
+ },
+ "rows": [
+  {
+   "position": 0,
+   "plain_value": -17,
+   "full_value": -17,
+   "plain_nodes": 3258486,
+   "full_nodes": 97828,
+   "same": true
+  },
+  {
+   "position": 1,
+   "plain_value": -16,
+   "full_value": -16,
+   "plain_nodes": 7934387,
+   "full_nodes": 206872,
+   "same": true
+  },
+  {
+   "position": 2,
+   "plain_value": -4,
+   "full_value": -4,
+   "plain_nodes": 2789988,
+   "full_nodes": 113643,
+   "same": true
+  },
+  {
+   "position": 3,
+   "plain_value": 9,
+   "full_value": 9,
+   "plain_nodes": 4177633,
+   "full_nodes": 120186,
+   "same": true
+  },
+  {
+   "position": 4,
+   "plain_value": -5,
+   "full_value": -5,
+   "plain_nodes": 4717488,
+   "full_nodes": 131784,
+   "same": true
+  },
+  {
+   "position": 5,
+   "plain_value": 10,
+   "full_value": 10,
+   "plain_nodes": 2023251,
+   "full_nodes": 155312,
+   "same": true
+  },
+  {
+   "position": 6,
+   "plain_value": -10,
+   "full_value": -10,
+   "plain_nodes": 6341621,
+   "full_nodes": 106135,
+   "same": true
+  },
+  {
+   "position": 7,
+   "plain_value": -12,
+   "full_value": -12,
+   "plain_nodes": 6458845,
+   "full_nodes": 138918,
+   "same": true
+  },
+  {
+   "position": 8,
+   "plain_value": 17,
+   "full_value": 17,
+   "plain_nodes": 5046986,
+   "full_nodes": 170777,
+   "same": true
+  },
+  {
+   "position": 9,
+   "plain_value": 14,
+   "full_value": 14,
+   "plain_nodes": 7427718,
+   "full_nodes": 157791,
+   "same": true
+  },
+  {
+   "position": 10,
+   "plain_value": 3,
+   "full_value": 3,
+   "plain_nodes": 4401633,
+   "full_nodes": 124830,
+   "same": true
+  }
+ ]
+}

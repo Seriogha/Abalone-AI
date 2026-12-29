@@ -1,0 +1,3 @@
+pygame>=2.5      # user interface
+numpy>=1.24      # bitboard-free helpers, sounds, learning (apex/learn)
+pytest>=7        # tests

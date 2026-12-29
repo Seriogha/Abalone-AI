@@ -1,0 +1,61 @@
+{
+ "summary": {
+  "a": "apex",
+  "b": "greedy",
+  "games": 4,
+  "time_per_move": 0.5,
+  "max_plies": 200,
+  "seed": 1,
+  "W": 4,
+  "D": 0,
+  "L": 0,
+  "score_rate": 1.0,
+  "wilson95": [
+   0.51,
+   1.0
+  ],
+  "minutes": 2.08
+ },
+ "games": [
+  {
+   "winner": 1,
+   "plies": 200,
+   "lost_black": 0,
+   "lost_white": 3,
+   "end": "ply_limit",
+   "moves": [],
+   "game": 0,
+   "a_color": "black"
+  },
+  {
+   "winner": -1,
+   "plies": 96,
+   "lost_black": 6,
+   "lost_white": 1,
+   "end": "six",
+   "moves": [],
+   "game": 1,
+   "a_color": "white"
+  },
+  {
+   "winner": 1,
+   "plies": 133,
+   "lost_black": 0,
+   "lost_white": 6,
+   "end": "six",
+   "moves": [],
+   "game": 2,
+   "a_color": "black"
+  },
+  {
+   "winner": -1,
+   "plies": 64,
+   "lost_black": 6,
+   "lost_white": 0,
+   "end": "six",
+   "moves": [],
+   "game": 3,
+   "a_color": "white"
+  }
+ ]
+}

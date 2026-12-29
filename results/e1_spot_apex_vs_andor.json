@@ -1,0 +1,81 @@
+{
+ "summary": {
+  "a": "apex",
+  "b": "and_or",
+  "games": 6,
+  "time_per_move": 0.5,
+  "max_plies": 200,
+  "seed": 1,
+  "W": 6,
+  "D": 0,
+  "L": 0,
+  "score_rate": 1.0,
+  "wilson95": [
+   0.61,
+   1.0
+  ],
+  "minutes": 9.07
+ },
+ "games": [
+  {
+   "winner": 1,
+   "plies": 200,
+   "lost_black": 0,
+   "lost_white": 3,
+   "end": "ply_limit",
+   "moves": [],
+   "game": 0,
+   "a_color": "black"
+  },
+  {
+   "winner": -1,
+   "plies": 200,
+   "lost_black": 3,
+   "lost_white": 0,
+   "end": "ply_limit",
+   "moves": [],
+   "game": 1,
+   "a_color": "white"
+  },
+  {
+   "winner": 1,
+   "plies": 200,
+   "lost_black": 1,
+   "lost_white": 3,
+   "end": "ply_limit",
+   "moves": [],
+   "game": 2,
+   "a_color": "black"
+  },
+  {
+   "winner": -1,
+   "plies": 200,
+   "lost_black": 2,
+   "lost_white": 1,
+   "end": "ply_limit",
+   "moves": [],
+   "game": 3,
+   "a_color": "white"
+  },
+  {
+   "winner": 1,
+   "plies": 200,
+   "lost_black": 1,
+   "lost_white": 3,
+   "end": "ply_limit",
+   "moves": [],
+   "game": 4,
+   "a_color": "black"
+  },
+  {
+   "winner": -1,
+   "plies": 200,
+   "lost_black": 4,
+   "lost_white": 0,
+   "end": "ply_limit",
+   "moves": [],
+   "game": 5,
+   "a_color": "white"
+  }
+ ]
+}

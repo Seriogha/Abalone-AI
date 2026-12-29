@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+data/*.jsonl
+logs/
+*.pyc
+.venv/
+venv/
+.vscode/
